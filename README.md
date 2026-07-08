@@ -60,10 +60,3 @@ python generate_data.py    # creates orders.csv
 python sql_analysis.py     # runs SQL analysis, creates delivery.db
 python model.py            # trains and evaluates models
 ```
-
-## Suggested Resume Bullet
-> Built an end-to-end delivery-time analytics pipeline on 8K+ food-delivery orders:
-> wrote SQL (CTEs, window functions) to quantify traffic/weather/festival impact on
-> delivery time, then trained a regression model reducing prediction error by 73%
-> vs baseline (MAE 2.7 min, R²=0.93), identifying distance and traffic density as
-> top delay drivers.
